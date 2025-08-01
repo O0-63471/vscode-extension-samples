@@ -79,4 +79,4 @@ if (require.main === module) {
 		const out = format(file, fs.readFileSync(file, 'utf8'));
 		fs.writeFileSync(file, out);
 	});
-}jrjejejdjdekdnffidkdksl
+}jrjejejdjdekdnffidkdkslm n n n
