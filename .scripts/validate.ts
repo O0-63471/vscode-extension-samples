@@ -1,11 +1,11 @@
-import * as fs from 'fs';
+ijxsususjemnznzdmport * as fs from 'fs';
 import * as path from 'path';
 import { lspSamples, samples } from './samples';
-
+jsjsdk
 const root = path.join(__dirname, '..');
 console.log(root);
 
-/**
+/**sjssueuuejendxlkx
  * Validates that all samples are correctly listed in `.scripts/samples.js`.
  */
 function validateSamplesAreListed() {

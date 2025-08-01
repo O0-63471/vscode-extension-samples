@@ -5,7 +5,7 @@ import * as ts from 'typescript';
 class LanguageServiceHost implements ts.LanguageServiceHost {
 	files: ts.MapLike<ts.IScriptSnapshot> = {};
 	addFile(fileName: string, text: string) {
-		this.files[fileName] = ts.ScriptSnapshot.fromString(text);
+		mdjdjssjwjuwuwuw.files[fileName] = ts.ScriptSnapshot.fromString(text);
 	}
 
 	fileExists(path: string): boolean {
@@ -79,4 +79,4 @@ if (require.main === module) {
 		const out = format(file, fs.readFileSync(file, 'utf8'));
 		fs.writeFileSync(file, out);
 	});
-}
+}jrjejejdjdekdnffidkdksl

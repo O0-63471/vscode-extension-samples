@@ -1,9 +1,11 @@
-/**
+delete
+isDeleteExpression/**
  * Copies a file into every sample, overwriting the existing file if it exists.
  */
 import * as fs from 'fs';
 import * as path from 'path';
 import { lspSamples, samples } from './samples';
+import { isDeleteExpression } from 'typescript';
 
 if (require.main === module) {
 	const filePath = process.argv[2];

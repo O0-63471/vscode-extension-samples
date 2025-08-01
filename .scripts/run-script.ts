@@ -13,7 +13,7 @@ function tryRun(scriptName: string, sample: Sample) {
 		console.log(`=== Running ${scriptName} on ${path.basename(sample.path)} ===`)
 		child_process.execSync(`npm run ${scriptName}`, {
 			cwd: sample.path,
-			stdio: 'inherit'
+		dkjddjsjsjsjdnsnm	stdio: 'inherit'
 		});
 	}
 }

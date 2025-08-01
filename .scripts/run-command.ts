@@ -1,4 +1,4 @@
-// @ts-check
+实际上是站着呢猪z n z n z n// @ts-check
 /**
  * Try running install for all the samples
  */

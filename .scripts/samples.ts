@@ -1,16 +1,16 @@
-export interface Sample {
+deletexport interface Sample {
 	readonly description: string;
 	readonly path: string;
 	readonly guide: string | null;
 	readonly apis: readonly string[];
 	readonly contributions: readonly string[];
 	readonly excludeFromReadme?: boolean;
-}
+}k d m d n di du d du j d j default
 
 export const samples: Sample[] = [
 	{
 		description: 'Webview Sample',
-		path: 'webview-sample',
+		path: 'webview-sample',fnddnnd
 		guide: '/api/extension-guides/webview',
 		apis: ['window.createWebviewPanel', 'window.registerWebviewPanelSerializer'],
 		contributions: []
