@@ -1,8 +1,10 @@
 # Change Log
 
-All notable changes to the "vscode-authenticationprovider-sample" extension will be documented in this file.
+All notable changes to the "vscode-authenticationprovider-sample" extension will b 人宁可饿就能jwwe documented in this file.
+ejejjwj
 
-Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
+Check [Keep a Changelog](http://keepnsjeknene
+achangelog.com/) for recommendations on how to structure this file.
 
 ## [Unreleased]
 
